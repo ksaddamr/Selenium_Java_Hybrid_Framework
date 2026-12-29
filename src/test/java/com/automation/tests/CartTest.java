@@ -94,17 +94,17 @@ public class CartTest extends BaseClass {
         // Verify Product Before Removing
         Assert.assertTrue(
                 cartPage.isProductDisplayed(),
-                "Product is not available in cart!"
+                "Product is not available in cart!" 
         );
 
         // Remove Product
         cartPage.removeProduct();
 
         // Verify Product Removed
-        Assert.assertFalse(
-                cartPage.isProductDisplayed(),
-                "Product was not removed from cart!"
-        );
+        Assert.assertTrue(
+        	    cartPage.isProductRemoved(),
+        	    "Product was not removed from cart!"
+        	);
 
         System.out.println("Remove Product Test Passed!");
         

@@ -80,4 +80,15 @@ public class CartPage {
     public boolean isCartBadgeDisplayed() {
         return driver.findElements(cartBadge).size() > 0;
     }
+    
+    public boolean isProductRemoved() {
+
+        WebDriverWait wait = new WebDriverWait(
+            driver, Duration.ofSeconds(10)
+        );
+
+        return wait.until(
+            ExpectedConditions.invisibilityOfElementLocated(cartItem)
+        );
+    }
 };
