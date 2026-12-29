@@ -2,40 +2,12 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-29T14:22:37 IST" name="Cross Browser Suite" finished-at="2026-12-29T14:22:45 IST" duration-ms="8087">
+  <suite started-at="2026-12-29T18:58:44 IST" name="Default suite" finished-at="2026-12-29T18:58:58 IST" duration-ms="13272">
     <groups>
-      <group name="smoke">
-        <method signature="LoginTest.verifyLoginTest()[pri:0, instance:com.automation.tests.LoginTest@24e83d19]" name="verifyLoginTest" class="com.automation.tests.LoginTest"/>
-        <method signature="LoginTest.verifyLoginTest()[pri:0, instance:com.automation.tests.LoginTest@6dcc40f5]" name="verifyLoginTest" class="com.automation.tests.LoginTest"/>
-        <method signature="LoginTest.verifyLoginTest()[pri:0, instance:com.automation.tests.LoginTest@70887727]" name="verifyLoginTest" class="com.automation.tests.LoginTest"/>
-      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-12-29T14:22:37 IST" name="Edge Test" finished-at="2026-12-29T14:22:41 IST" duration-ms="4028">
-      <class name="com.automation.tests.LoginTest">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.LoginTest@70887727]" started-at="2026-12-29T14:22:37 IST" name="setup" finished-at="2026-12-29T14:22:40 IST" duration-ms="2878" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[edge]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyLoginTest()[pri:0, instance:com.automation.tests.LoginTest@70887727]" started-at="2026-12-29T14:22:40 IST" name="verifyLoginTest" finished-at="2026-12-29T14:22:41 IST" duration-ms="775" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginTest@70887727]" started-at="2026-12-29T14:22:41 IST" name="tearDown" finished-at="2026-12-29T14:22:41 IST" duration-ms="303" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.automation.tests.LoginTest -->
-    </test> <!-- Edge Test -->
-    <test started-at="2026-12-29T14:22:37 IST" name="Chrome Test" finished-at="2026-12-29T14:22:42 IST" duration-ms="4975">
-      <class name="com.automation.tests.LoginTest">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.LoginTest@24e83d19]" started-at="2026-12-29T14:22:37 IST" name="setup" finished-at="2026-12-29T14:22:41 IST" duration-ms="3840" status="PASS">
+    <test started-at="2026-12-29T18:58:44 IST" name="Default test" finished-at="2026-12-29T18:58:58 IST" duration-ms="13272">
+      <class name="com.automation.tests.LoginDataDrivenTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:46 IST" name="setup" finished-at="2026-12-29T18:58:55 IST" duration-ms="9046" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -46,38 +18,104 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyLoginTest()[pri:0, instance:com.automation.tests.LoginTest@24e83d19]" started-at="2026-12-29T14:22:41 IST" name="verifyLoginTest" finished-at="2026-12-29T14:22:42 IST" duration-ms="904" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginTest@24e83d19]" started-at="2026-12-29T14:22:42 IST" name="tearDown" finished-at="2026-12-29T14:22:42 IST" duration-ms="168" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.automation.tests.LoginTest -->
-    </test> <!-- Chrome Test -->
-    <test started-at="2026-12-29T14:22:37 IST" name="Firefox Test" finished-at="2026-12-29T14:22:45 IST" duration-ms="8087">
-      <class name="com.automation.tests.LoginTest">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.LoginTest@6dcc40f5]" started-at="2026-12-29T14:22:37 IST" name="setup" finished-at="2026-12-29T14:22:45 IST" duration-ms="7251" status="PASS">
+        <test-method signature="verifyLoginWithMultipleData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:55 IST" name="verifyLoginWithMultipleData" data-provider="loginData" finished-at="2026-12-29T18:58:55 IST" duration-ms="282" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[firefox]]>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Success]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithMultipleData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:55 IST" name="tearDown" finished-at="2026-12-29T18:58:55 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:55 IST" name="setup" finished-at="2026-12-29T18:58:56 IST" duration-ms="950" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyLoginTest()[pri:0, instance:com.automation.tests.LoginTest@6dcc40f5]" started-at="2026-12-29T14:22:45 IST" name="verifyLoginTest" finished-at="2026-12-29T14:22:45 IST" duration-ms="190" status="PASS">
+        <test-method signature="verifyLoginWithMultipleData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:56 IST" name="verifyLoginWithMultipleData" data-provider="loginData" finished-at="2026-12-29T18:58:56 IST" duration-ms="200" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[LockedOut]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginTest@6dcc40f5]" started-at="2026-12-29T14:22:45 IST" name="tearDown" finished-at="2026-12-29T14:22:45 IST" duration-ms="584" status="PASS">
+        </test-method> <!-- verifyLoginWithMultipleData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:56 IST" name="tearDown" finished-at="2026-12-29T18:58:56 IST" duration-ms="116" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- com.automation.tests.LoginTest -->
-    </test> <!-- Firefox Test -->
-  </suite> <!-- Cross Browser Suite -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:56 IST" name="setup" finished-at="2026-12-29T18:58:57 IST" duration-ms="985" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithMultipleData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:57 IST" name="verifyLoginWithMultipleData" data-provider="loginData" finished-at="2026-12-29T18:58:57 IST" duration-ms="200" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[invalid_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wrong123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Failure]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithMultipleData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:57 IST" name="tearDown" finished-at="2026-12-29T18:58:58 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.tests.LoginDataDrivenTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
