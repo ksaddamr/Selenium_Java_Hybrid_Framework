@@ -41,7 +41,14 @@ public class ProductsPage {
 
     // Add Product to Cart
     public void addBackpackToCart() {
-        driver.findElement(backpackAddToCart).click();
+
+        WebDriverWait wait = new WebDriverWait(
+                driver, Duration.ofSeconds(15)
+        );
+
+        wait.until(
+            ExpectedConditions.elementToBeClickable(backpackAddToCart)
+        ).click();
     }
 
     // Remove Product from Cart
@@ -50,7 +57,7 @@ public class ProductsPage {
     }
     
     // Shoping cart badge
-    public String getCartBadgeCount() {
+    public String getCartBadgeCount() { 
         return driver.findElement(cartBadge).getText();
     }
 }

@@ -1,7 +1,11 @@
 package com.automation.pages;
 
+import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class LoginPage {
 
@@ -36,7 +40,17 @@ public class LoginPage {
         enterUsername(username);
         enterPassword(password);
         clickLoginButton();
-    } 
+
+        WebDriverWait wait = new WebDriverWait(
+                driver, Duration.ofSeconds(15)
+        );
+
+        wait.until(
+            ExpectedConditions.visibilityOfElementLocated(
+                By.className("title")
+            )
+        );
+    }
     
     // Message for Error
     

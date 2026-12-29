@@ -24,18 +24,40 @@ public class CartPage {
 
     // Click Cart Icon
     public void clickCartIcon() {
-        driver.findElement(cartIcon).click();
+
+        WebDriverWait wait = new WebDriverWait(
+                driver, Duration.ofSeconds(15)
+        );
+
+        wait.until(
+            ExpectedConditions.elementToBeClickable(cartIcon)
+        ).click();
     }
 
     // Get Cart Product Name
     public String getCartProductName() {
-        return driver.findElement(cartItem).getText();
+
+        WebDriverWait wait = new WebDriverWait(
+                driver, Duration.ofSeconds(15)
+        );
+
+        return wait.until(
+            ExpectedConditions.visibilityOfElementLocated(cartItem)
+        ).getText();
     }
 
     // Remove Product
     public void removeProduct() {
-        driver.findElement(removeButton).click();
+
+        WebDriverWait wait = new WebDriverWait(
+                driver, Duration.ofSeconds(15)
+        );
+
+        wait.until(
+            ExpectedConditions.elementToBeClickable(removeButton)
+        ).click();
     }
+    
     
     public boolean isProductDisplayed() {
 
