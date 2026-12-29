@@ -10,7 +10,7 @@ public class AnnotationTest extends BaseClass {
 	public void loginTest() {
 	    System.out.println("Login Test === Only Somke Run");
 	}
-
+ 
 	@Test(groups = "regression")
 	public void productTest() {
 	    System.out.println("Product Test === Only regression Run");
