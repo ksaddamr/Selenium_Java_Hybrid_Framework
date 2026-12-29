@@ -1,0 +1,17 @@
+
+# Maven build files
+target/
+
+# Eclipse workspace files
+.classpath
+.project
+.settings/
+
+# Test execution output
+screenshots/
+reports/
+logs/
+
+# Temporary files
+*.log
+*.tmp
