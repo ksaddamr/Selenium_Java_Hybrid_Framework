@@ -1,0 +1,1 @@
+Jenkins Poll SCM automatic build trigger configured.
