@@ -25,27 +25,31 @@ public void verifyLoginWithMultipleData(
 
     if (expectedResult.equalsIgnoreCase("Success")) {
 
+        loginPage.waitForProductsPage();
+
         Assert.assertTrue(
-                driver.getCurrentUrl().contains("inventory.html"),
-                "Login should be successful!"
+            driver.getCurrentUrl().contains("inventory.html"),
+            "Login should be successful!"
         );
 
     } else {
+
+        loginPage.waitForLoginError();
 
         String actualError = loginPage.getLoginErrorMessage();
 
         if (expectedResult.equalsIgnoreCase("LockedOut")) {
 
             Assert.assertTrue(
-                    actualError.contains("locked out"),
-                    "Expected locked out error!"
+                actualError.contains("locked out"),
+                "Expected locked out error!"
             );
 
         } else if (expectedResult.equalsIgnoreCase("Failure")) {
 
             Assert.assertTrue(
-                    actualError.contains("Username and password do not match"),
-                    "Expected invalid credentials error!"
+                actualError.contains("Username and password do not match"),
+                "Expected invalid credentials error!"
             );
         }
     }

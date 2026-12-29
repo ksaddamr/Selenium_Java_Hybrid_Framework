@@ -40,9 +40,19 @@ public class LoginPage {
         enterUsername(username);
         enterPassword(password);
         clickLoginButton();
+    }
+    
+    // Message for Error
+    
+    public String getLoginErrorMessage() {
+        return driver.findElement(errorMessage).getText();
+    }
+    
+    // wait for login error method
+    public void waitForProductsPage() {
 
         WebDriverWait wait = new WebDriverWait(
-                driver, Duration.ofSeconds(15)
+            driver, Duration.ofSeconds(15)
         );
 
         wait.until(
@@ -51,10 +61,15 @@ public class LoginPage {
             )
         );
     }
-    
-    // Message for Error
-    
-    public String getLoginErrorMessage() {
-        return driver.findElement(errorMessage).getText();
+
+    public void waitForLoginError() {
+
+        WebDriverWait wait = new WebDriverWait(
+            driver, Duration.ofSeconds(15)
+        );
+
+        wait.until(
+            ExpectedConditions.visibilityOfElementLocated(errorMessage)
+        );
     }
 }
