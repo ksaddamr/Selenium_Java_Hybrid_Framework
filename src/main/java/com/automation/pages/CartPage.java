@@ -1,3 +1,4 @@
+
 package com.automation.pages;
 
 import java.time.Duration;
@@ -13,7 +14,7 @@ public class CartPage {
 
     // Locators
     private By cartIcon = By.className("shopping_cart_link");
-    private By cartItem = By.className("inventory_item_name"); 
+    private By cartItem = By.className("inventory_item_name");
     private By removeButton = By.id("remove-sauce-labs-backpack");
     private By cartBadge = By.className("shopping_cart_badge");
 
@@ -30,7 +31,7 @@ public class CartPage {
         );
 
         wait.until(
-            ExpectedConditions.elementToBeClickable(cartIcon)
+                ExpectedConditions.elementToBeClickable(cartIcon)
         ).click();
     }
 
@@ -42,7 +43,7 @@ public class CartPage {
         );
 
         return wait.until(
-            ExpectedConditions.visibilityOfElementLocated(cartItem)
+                ExpectedConditions.visibilityOfElementLocated(cartItem)
         ).getText();
     }
 
@@ -54,11 +55,11 @@ public class CartPage {
         );
 
         wait.until(
-            ExpectedConditions.elementToBeClickable(removeButton)
+                ExpectedConditions.elementToBeClickable(removeButton)
         ).click();
     }
-    
-    
+
+    // Verify Product Displayed
     public boolean isProductDisplayed() {
 
         WebDriverWait wait = new WebDriverWait(
@@ -67,7 +68,7 @@ public class CartPage {
 
         try {
             wait.until(
-                ExpectedConditions.visibilityOfElementLocated(cartItem)
+                    ExpectedConditions.visibilityOfElementLocated(cartItem)
             );
             return true;
 
@@ -75,20 +76,27 @@ public class CartPage {
             return false;
         }
     }
-    
-    // Cart Badge
+
+    // Verify Cart Badge Displayed
     public boolean isCartBadgeDisplayed() {
         return driver.findElements(cartBadge).size() > 0;
     }
-    
+
+    // Verify Product Removed
     public boolean isProductRemoved() {
 
         WebDriverWait wait = new WebDriverWait(
-            driver, Duration.ofSeconds(10)
+                driver, Duration.ofSeconds(15)
         );
 
-        return wait.until(
-            ExpectedConditions.invisibilityOfElementLocated(cartItem)
-        );
+        try {
+            wait.until(
+                    ExpectedConditions.invisibilityOfElementLocated(cartItem)
+            );
+            return driver.findElements(cartItem).isEmpty();
+
+        } catch (org.openqa.selenium.TimeoutException e) {
+            return false;
+        }
     }
-};
+}
