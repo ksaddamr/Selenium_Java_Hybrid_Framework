@@ -1,5 +1,5 @@
-pipeline {
 
+pipeline {
     agent any
 
     tools {
@@ -8,7 +8,6 @@ pipeline {
     }
 
     stages {
-
         stage('Git Checkout') {
             steps {
                 checkout scm
@@ -29,27 +28,25 @@ pipeline {
     }
 
     post {
-        post {
-    always {
-        junit 'target/surefire-reports/TEST-*.xml'
+        always {
+            junit 'target/surefire-reports/TEST-*.xml'
 
-        publishHTML(target: [
-            reportName: 'Extent Automation Report',
-            reportDir: 'reports',
-            reportFiles: 'AutomationReport.html',
-            keepAll: true,
-            alwaysLinkToLastBuild: true,
-            allowMissing: false
-        ])
-    }
+            publishHTML(target: [
+                reportName: 'Extent Automation Report',
+                reportDir: 'reports',
+                reportFiles: 'AutomationReport.html',
+                keepAll: true,
+                alwaysLinkToLastBuild: true,
+                allowMissing: false
+            ])
+        }
 
-    success {
-        echo 'Automation Pipeline Executed Successfully!'
-    }
+        success {
+            echo 'Automation Pipeline Executed Successfully!'
+        }
 
-    failure {
-        echo 'Automation Pipeline Failed!'
-    }
-}
+        failure {
+            echo 'Automation Pipeline Failed!'
+        }
     }
 }
