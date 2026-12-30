@@ -29,16 +29,27 @@ pipeline {
     }
 
     post {
-        always {
-            junit 'target/surefire-reports/TEST-*.xml'
-        }
+        post {
+    always {
+        junit 'target/surefire-reports/TEST-*.xml'
 
-        success {
-            echo 'Automation Pipeline Executed Successfully!'
-        }
+        publishHTML(target: [
+            reportName: 'Extent Automation Report',
+            reportDir: 'reports',
+            reportFiles: 'AutomationReport.html',
+            keepAll: true,
+            alwaysLinkToLastBuild: true,
+            allowMissing: false
+        ])
+    }
 
-        failure {
-            echo 'Automation Pipeline Failed!'
-        }
+    success {
+        echo 'Automation Pipeline Executed Successfully!'
+    }
+
+    failure {
+        echo 'Automation Pipeline Failed!'
+    }
+}
     }
 }

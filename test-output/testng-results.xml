@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-29T18:58:44 IST" name="Default suite" finished-at="2026-12-29T18:58:58 IST" duration-ms="13272">
+  <suite started-at="2026-12-30T01:02:43 IST" name="Default suite" finished-at="2026-12-30T01:03:00 IST" duration-ms="17443">
     <groups>
+      <group name="regression">
+        <method signature="CartTest.verifyProductInCart()[pri:1, instance:com.automation.tests.CartTest@25ddbbbb]" name="verifyProductInCart" class="com.automation.tests.CartTest"/>
+        <method signature="CartTest.verifyRemoveProductFromCart()[pri:2, instance:com.automation.tests.CartTest@25ddbbbb]" name="verifyRemoveProductFromCart" class="com.automation.tests.CartTest"/>
+      </group> <!-- regression -->
     </groups>
-    <test started-at="2026-12-29T18:58:44 IST" name="Default test" finished-at="2026-12-29T18:58:58 IST" duration-ms="13272">
-      <class name="com.automation.tests.LoginDataDrivenTest">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:46 IST" name="setup" finished-at="2026-12-29T18:58:55 IST" duration-ms="9046" status="PASS">
+    <test started-at="2026-12-30T01:02:43 IST" name="Default test" finished-at="2026-12-30T01:03:00 IST" duration-ms="17443">
+      <class name="com.automation.tests.CartTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.CartTest@25ddbbbb]" started-at="2026-12-30T01:02:43 IST" name="setup" finished-at="2026-12-30T01:02:48 IST" duration-ms="4459" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,32 +22,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyLoginWithMultipleData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:55 IST" name="verifyLoginWithMultipleData" data-provider="loginData" finished-at="2026-12-29T18:58:55 IST" duration-ms="282" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[standard_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Success]]>
-              </value>
-            </param>
-          </params>
+        <test-method signature="verifyProductInCart()[pri:1, instance:com.automation.tests.CartTest@25ddbbbb]" started-at="2026-12-30T01:02:48 IST" name="verifyProductInCart" finished-at="2026-12-30T01:02:54 IST" duration-ms="6694" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyLoginWithMultipleData -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:55 IST" name="tearDown" finished-at="2026-12-29T18:58:55 IST" duration-ms="148" status="PASS">
+        </test-method> <!-- verifyProductInCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.CartTest@25ddbbbb]" started-at="2026-12-30T01:02:54 IST" name="tearDown" finished-at="2026-12-30T01:02:55 IST" duration-ms="287" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:55 IST" name="setup" finished-at="2026-12-29T18:58:56 IST" duration-ms="950" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.CartTest@25ddbbbb]" started-at="2026-12-30T01:02:55 IST" name="setup" finished-at="2026-12-30T01:02:56 IST" duration-ms="1406" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -54,68 +41,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyLoginWithMultipleData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:56 IST" name="verifyLoginWithMultipleData" data-provider="loginData" finished-at="2026-12-29T18:58:56 IST" duration-ms="200" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[locked_out_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[LockedOut]]>
-              </value>
-            </param>
-          </params>
+        <test-method signature="verifyRemoveProductFromCart()[pri:2, instance:com.automation.tests.CartTest@25ddbbbb]" started-at="2026-12-30T01:02:56 IST" name="verifyRemoveProductFromCart" finished-at="2026-12-30T01:03:00 IST" duration-ms="4273" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyLoginWithMultipleData -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:56 IST" name="tearDown" finished-at="2026-12-29T18:58:56 IST" duration-ms="116" status="PASS">
+        </test-method> <!-- verifyRemoveProductFromCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.CartTest@25ddbbbb]" started-at="2026-12-30T01:03:00 IST" name="tearDown" finished-at="2026-12-30T01:03:00 IST" duration-ms="230" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:56 IST" name="setup" finished-at="2026-12-29T18:58:57 IST" duration-ms="985" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyLoginWithMultipleData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:57 IST" name="verifyLoginWithMultipleData" data-provider="loginData" finished-at="2026-12-29T18:58:57 IST" duration-ms="200" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[invalid_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[wrong123]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Failure]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyLoginWithMultipleData -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.LoginDataDrivenTest@7651218e]" started-at="2026-12-29T18:58:57 IST" name="tearDown" finished-at="2026-12-29T18:58:58 IST" duration-ms="131" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.automation.tests.LoginDataDrivenTest -->
+      </class> <!-- com.automation.tests.CartTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
